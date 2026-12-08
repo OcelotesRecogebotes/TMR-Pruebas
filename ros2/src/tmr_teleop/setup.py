@@ -23,8 +23,7 @@ setup(
         ],
     },
     entry_points={
-        'console_scripts': [
-             'wifi_receiver = tmr_teleop.wifi_receiver:main',
+        'console_scripts': ['wifi_receiver = tmr_teleop.wifi_receiver:main',
         ],
     },
 )
